@@ -1,0 +1,1 @@
+echo "# My Node App\nIni adalah proyek latihan Node.js di WSL." > README.md
